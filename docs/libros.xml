@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<librerias>
+
+    <libreria nombre="Amazon">
+        <libro isbn="9788441532100">
+            <titulo>XML para Principiantes</titulo>
+            <nivel>basico</nivel>
+            <autores>
+                <autor>Juan Pérez</autor>
+            </autores>
+            <editorial>Anaya</editorial>
+            <fecha_publicacion>2022-03-15</fecha_publicacion>
+            <web>https://www.amazon.es/xml-principiantes</web>
+            <precio>24.95</precio>
+        </libro>
+
+        <libro isbn="9788420545671">
+            <titulo>XML y Tecnologías Web</titulo>
+            <nivel>intermedio</nivel>
+            <autores>
+                <autor>María López</autor>
+                <autor>Carlos Ruiz</autor>
+            </autores>
+            <editorial>Pearson</editorial>
+            <fecha_publicacion>2021-10-20</fecha_publicacion>
+            <web>https://www.amazon.es/xml-tecnologias-web</web>
+            <precio>32.50</precio>
+        </libro>
+
+        <libro isbn="9788499647894">
+            <titulo>XML Avanzado</titulo>
+            <nivel>avanzado</nivel>
+            <autores>
+                <autor>Pedro Martínez</autor>
+            </autores>
+            <editorial>Ra-Ma</editorial>
+            <fecha_publicacion>2023-01-10</fecha_publicacion>
+            <web>https://www.amazon.es/xml-avanzado</web>
+            <precio>39.95</precio>
+        </libro>
+    </libreria>
+
+    <libreria nombre="Casa del Libro">
+        <libro isbn="9788426729006">
+            <titulo>Aprendiendo XML</titulo>
+            <nivel>basico</nivel>
+            <autores>
+                <autor>Ana Gómez</autor>
+            </autores>
+            <editorial>Marcombo</editorial>
+            <fecha_publicacion>2020-05-18</fecha_publicacion>
+            <web>https://www.casadellibro.com/aprendiendo-xml</web>
+            <precio>21.90</precio>
+        </libro>
+
+        <libro isbn="9788441540006">
+            <titulo>Diseño de Documentos XML</titulo>
+            <nivel>intermedio</nivel>
+            <autores>
+                <autor>Luis Fernández</autor>
+            </autores>
+            <editorial>Anaya Multimedia</editorial>
+            <fecha_publicacion>2022-09-08</fecha_publicacion>
+            <web>https://www.casadellibro.com/diseno-documentos-xml</web>
+            <precio>29.95</precio>
+        </libro>
+
+        <libro isbn="9788420548900">
+            <titulo>XML Profesional</titulo>
+            <nivel>avanzado</nivel>
+            <autores>
+                <autor>Javier Ortega</autor>
+                <autor>Sonia Martín</autor>
+            </autores>
+            <editorial>Pearson</editorial>
+            <fecha_publicacion>2023-11-12</fecha_publicacion>
+            <web>https://www.casadellibro.com/xml-profesional</web>
+            <precio>44.50</precio>
+        </libro>
+    </libreria>
+
+</librerias>
